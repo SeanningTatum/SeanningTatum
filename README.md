@@ -37,7 +37,7 @@ Visit my website here: [seanurgel.dev](https://seanurgel.dev)
 
 ### (Client Work) Apps that I've posted on the App Store / Play Store
 - Recordbook
-  - iOS - Coming Soon!
+  - iOS - https://apps.apple.com/us/app/recordbook-ai/id6740286645
   - Android - Coming Soon!   
 - Hubble(Singapore) 
   - iOS - https://apps.apple.com/sg/app/hubble-app/id1513176880
