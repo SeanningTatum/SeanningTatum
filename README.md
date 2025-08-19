@@ -65,6 +65,7 @@ Visit my website here: [seanurgel.dev](https://seanurgel.dev)
 
 
 ### (Client Work) Websites That I've worked on 
+- Gritty (USA) - https://grittyhiring.com/
 - Scriptrank (USA) - https://scriptrank.io/
 - Abstract(Philippines) - https://www.abstract.ph/
 - Spenmo (Singapore) - https://spenmo.com/
@@ -73,6 +74,7 @@ Visit my website here: [seanurgel.dev](https://seanurgel.dev)
 - Snowball (New Zealand) - https://snowball-x.com/
 
 ### (Client Work) Webapps That I've Worked on
+- Gritty (USA) - https://app.grittyhiring.com/
 - Scriptrank (USA) - https://app.scriptrank.io/
 - Excel Dictionary (USA) - https://excel-dictionary-data-cleaner.vercel.app/
 - Jobmaker (Netherlands) - https://www.jobmaker.fr/
