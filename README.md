@@ -35,6 +35,11 @@ Visit my website here: [seanurgel.dev](https://seanurgel.dev)
 - Herman ([repo](https://github.com/SeanningTatum/herman)) - A rusty daemon / script that re-arranges files for you 
 --->
 
+### AI Agents projects that I've lead
+- Stranger Things x Doritos Telethon
+   - [Marketing Post](https://www.marketingdive.com/news/doritos-dials-up-80s-style-telethon-stranger-things-final-season/761225/)
+   - [Youtube Post](https://www.youtube.com/watch?v=zhgJ30raxhk)
+
 ### (Client Work) Apps that I've posted on the App Store / Play Store
 - Recordbook
   - iOS - https://apps.apple.com/us/app/recordbook-ai/id6740286645
