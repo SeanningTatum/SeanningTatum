@@ -30,10 +30,23 @@ Visit my website here: [seanurgel.dev](https://seanurgel.dev)
 - PSQL / noSQL
 - Google App Engine 
 - Rust 🦀
-<!---
-### Personal Projects / Learnings
-- Herman ([repo](https://github.com/SeanningTatum/herman)) - A rusty daemon / script that re-arranges files for you 
---->
+
+### 🛠️ Open Source / Personal Projects
+
+Agent tooling and full-stack apps I build in the open, mostly on Cloudflare Workers.
+
+- **[cf-saas-starter-react-router](https://github.com/SeanningTatum/cf-saas-starter-react-router)** — Harness-first, AI-first SaaS starter. Cloudflare Workers + React Router v7 + tRPC + D1 + Drizzle + Better Auth + Effect TS, with the same runtime locally and in production.
+- **[brain-axi](https://github.com/SeanningTatum/brain-axi)** — A single-file, zero-dependency CLI that gives coding agents durable memory. Reads and writes a `.brain/` directory (features, checkpoints, rules, recipes, plan reviews) as token-efficient [TOON](https://toonformat.dev/).
+- **[marketplace](https://github.com/SeanningTatum/marketplace)** — My plugin marketplace for Claude Code and Kimi Code: skills that scaffold an app, open a browser-verified and AI-reviewed PR, triage review comments, and cut a branded release.
+- **[home-karaoke](https://github.com/SeanningTatum/home-karaoke)** — 🎤 Open-source group karaoke. Host a room on the big screen, guests scan a QR to search YouTube and add songs to a live shared queue. Cloudflare Workers + Durable Objects + React Router v7 + Effect TS.
+- **[flappyboard](https://github.com/SeanningTatum/flappyboard)** — A split-flap message board for your TV, driven from your phone. Type your own text or let an LLM decide what the board says.
+- **[portfolio-v3](https://github.com/SeanningTatum/portfolio-v3)** — My portfolio, which is also a real running full-stack app on the same production stack I ship for clients. The site is the demo.
+
+Smaller tools:
+
+- **[linear-issue-importer](https://github.com/SeanningTatum/linear-issue-importer)** — Rust CLI for batch-creating Linear issues via their GraphQL API.
+- **[table-to-csv](https://github.com/SeanningTatum/table-to-csv)** — Rust CLI that converts SQL database dumps to CSV.
+- **[market-research-plugin](https://github.com/SeanningTatum/market-research-plugin)** — Claude Code plugin for interactive real estate market research reports.
 
 ### AI Agents projects that I've lead
 - Stranger Things x Doritos Telethon
