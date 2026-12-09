@@ -51,10 +51,10 @@ Currently putting all my learnings and architecture patterns into a software fac
 - ShoreTrade Seller - Commerce 
   - iOS - https://apps.apple.com/us/app/shoretrade-seller/id1460087449
   - Android - https://play.google.com/store/apps/details?id=com.shoretradeapp.seller&hl=en_US&gl=US
-- Asia Car Rider - Ride Hailing (China) 
+- Asia Car Rider - Ride Hailing
   - iOS - https://apps.apple.com/ph/app/asia-car-rider/id1395827754
   - Android - https://play.google.com/store/apps/details?id=asiacarservice.rider&hl=en_US&gl=US
-- Asia Car Driver - Ride Hailing  (China) 
+- Asia Car Driver - Ride Hailing
   - iOS - https://apps.apple.com/us/app/asia-car-driver/id1352184632
   - Android - https://play.google.com/store/apps/details?id=asiacarservice.driver&hl=en&gl=US
 
@@ -70,4 +70,4 @@ Currently putting all my learnings and architecture patterns into a software fac
 - Spenmo (Singapore) - https://spenmo.com/
 - Snowball (New Zealand) - https://snowball-x.com/
 
-There are more projects but hidden due to NDA.
+There are more projects but hidden due to NDA or private internal IP.
